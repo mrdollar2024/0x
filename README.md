@@ -8,31 +8,31 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/0xAurex-PROTOCOL-E11D2E?style=for-the-badge&labelColor=000000" />
-  <img src="https://img.shields.io/badge/CipherLabs-000000?style=for-the-badge&logo=hackthebox&logoColor=E11D2E" />
-  <img src="https://img.shields.io/badge/Zurich-CH-FFFFFF?style=for-the-badge&labelColor=E11D2E&color=FFFFFF&logoColor=black" />
+  <img src="https://img.shields.io/badge/CipherLabs-000000?style=for-the-badge&labelColor=000000&color=E11D2E" />
+  <img src="https://img.shields.io/badge/Zurich-CH-FFFFFF?style=for-the-badge&labelColor=E11D2E&color=FFFFFF" />
 </p>
 
 ---
 
-## `$ whoami`
+## whoami
 
-```bash
+<pre>
 $ whoami
 > 0xAurex PROTOCOL (mrdollar2024)
 
 $ cat identity.txt
-> org       : CipherLabs
-> base      : Zurich, Switzerland
-> focus     : Web3 / Airdrops / On-chain tools
-> motto     : 404: motivation not found, but code still shipping
+> org    : CipherLabs
+> base   : Zurich, Switzerland
+> focus  : Web3 / Airdrops / On-chain tools
+> motto  : 404: motivation not found, but code still shipping
 
 $ status
 > [OK] shipping...
-```
+</pre>
 
 ---
 
-## `./pinned_projects`
+## pinned_projects
 
 | Project | Description |
 |---|---|
@@ -42,7 +42,7 @@ $ status
 
 ---
 
-## `./stack`
+## stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
@@ -58,7 +58,7 @@ $ status
 
 ---
 
-## `./activity`
+## activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mrdollar2024&theme=dark&hide_border=true&background=000000&ring=E11D2E&fire=E11D2E&currStreakLabel=E11D2E&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=9E9E9E" />
